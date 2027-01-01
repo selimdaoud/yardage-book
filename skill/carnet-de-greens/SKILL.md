@@ -1,5 +1,5 @@
 ---
-name: carnet-de-greens
+name: "carnet-de-greens"
 description: Crée le carnet de greens réaliste d'un parcours de golf. Une page d'accueil montre tous les trous ; chaque green s'ouvre vu du dessus, avec zoom, rotation, flèches de pente et lecture de putt, d'après le relief laser et la photo aérienne. À utiliser dès que l'utilisateur veut les greens d'un golf, leurs pentes, un green book ou un carnet de parcours, même pour un seul green. Pour une visite en voiturette ou un paysage 3D complet, utiliser plutôt paysage-realiste. Realistic top-down golf green maps with slope arrows and putt reading.
 ---
 
@@ -50,6 +50,7 @@ Dis à l'utilisateur, en clair :
 - la précision du relief et la part de gris « douteux » si elle dépasse 15 % sur un green ;
 - que le trou est placé par défaut sur une zone plate, pas à sa place du jour, et qu'il se déplace dans la page ;
 - que la position des drapeaux déplacés reste sur l'appareil où il les a mis ;
+- que la force est la longueur du putt plat équivalent à stimp 10 : elle baisse quand le green est plus rapide, et il faut régler le stimp du jour dans la page ;
 - que la fluidité sur son appareil n'a pas été vérifiée, car l'essai se fait sans carte graphique.
 
 ## Règles
